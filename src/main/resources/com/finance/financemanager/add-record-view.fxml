@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.collections.FXCollections?>
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.finance.financemanager.AddRecordView">
+   <children>
+      <VBox fillWidth="false" prefHeight="200.0" prefWidth="450.0" spacing="15.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+         <children>
+            <HBox prefHeight="40.0" prefWidth="558.0">
+               <children>
+                  <Label prefHeight="34.0" prefWidth="95.0" text="金额" />
+                  <TextField prefHeight="35.0" prefWidth="300.0" />
+               </children>
+            </HBox>
+            <HBox prefHeight="40.0" prefWidth="558.0">
+               <children>
+                  <Label prefHeight="34.0" prefWidth="95.0" text="类型" />
+                  <RadioButton mnemonicParsing="false" prefHeight="35.0" prefWidth="150.0" text="收入" />
+                  <RadioButton mnemonicParsing="false" prefHeight="35.0" prefWidth="150.0" text="支出" />
+               </children>
+            </HBox>
+            <HBox prefHeight="40.0" prefWidth="558.0">
+               <children>
+                  <Label prefHeight="34.0" prefWidth="95.0" text="分类" />
+                  <ComboBox prefHeight="35.0" prefWidth="300.0" />
+                  <items>
+                  <FXCollections fx:factory="observableArrayList">
+                  <!--收入-->
+                  <String>工资</String>
+                  <String>兼职</String>
+                  <String>奖金</String>
+                  <String>其他</String>
+                  <!--支出-->
+                  <String>餐饮</String>
+                  <String>交通</String>
+                  <String>娱乐</String>
+                  <String>房租水电</String>
+                  <String>医疗</String>
+                  <String>服饰</String>
+                  <String>考试</String>
+                  </FXCollections>
+                  </items>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
